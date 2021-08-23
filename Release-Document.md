@@ -22,7 +22,7 @@ API's used - Please follow the API page
 API usage with App impact - Please follow the Application Impact Document
 
 Architecture Component Flow Diagram:
-<img src="https://user-images.githubusercontent.com/1692038/130414892-7276abad-51ff-41f3-a216-7584c6309d51.png" width=25%>   
+<img src="https://user-images.githubusercontent.com/1692038/130414892-7276abad-51ff-41f3-a216-7584c6309d51.png" width=50%>   
 
 
 
