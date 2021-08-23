@@ -1,0 +1,32 @@
+News Response -
+
+{
+  "status": "ok",
+  "totalResults": 87,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "CNN"
+      },
+      "author": "Abhradeep",
+      "title": "Android",
+      "description": "Latest in Android",
+      "url": "http://store.google.com",
+      "urlToImage": "https://lh3.googleusercontent.com/fnyMWXMS_wWmgD_YLOBG7ns8JqyyjsB4FkAncTy4--tP0SI3ezixzgrDtrZQx6Wxtim500LxaLeLm93Xa-ThWQ=v1-rw-w900",
+      "publishedAt": "2021-12-05T08:07:00Z"
+    }
+  ]
+}
+
+Number of comments Response -
+
+{
+  "comments" : 84
+}
+
+Number of likes Response -
+
+{
+  "likes" : 92
+}
