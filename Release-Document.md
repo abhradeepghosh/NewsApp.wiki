@@ -18,7 +18,7 @@ Future Goals :
 2. Increase the number of test cases
 3. Improvement in code base
 
-API's used - Please follow the API page
+API's used - Please follow the API page ( https://github.com/abhradeepghosh/NewsApp/wiki/News-APIs )
 
 API usage with App impact - Please follow the Application Impact Document
 
